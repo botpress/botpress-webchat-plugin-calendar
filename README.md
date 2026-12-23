@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> This repository is archived and no longer maintained. It belongs to an earlier version of Botpress. Botpress is now the AI agent platform for customer support: see [botpress.com](https://botpress.com) and the current code at [botpress/botpress](https://github.com/botpress/botpress).
+
 This is a plugin for `botpress-platform-webchat` that gives you ability to use date picker
 that allows to choose from provided slots.
 
